@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="MakCan Laundry - Layanan laundry profesional bersih, wangi, dan antar-jemput tepat waktu."
+      content="MakCan Laundry - Layanan laundry profesional bersih, wangi, dan antar tepat waktu."
     />
     <title>MakCan Laundry</title>
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
@@ -15,44 +15,86 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
       rel="stylesheet"
     />
-    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <div class="bar-atas">
-      Gratis Antar Minimal 5 kg - Pakaian Wangi & Higienis - Garansi Cuci Ulang
+    <div class="top-bar">
+      Gratis Antar Minimal 5 Kg - Pakaian Wangi &Higienis - Garansi Cuci Ulang
     </div>
 
     <header class="header">
-      <div class="container header-top"
-      <a href="index.html" class="logo">
-        <div class="logo-icon" aria-hidden="true">🧺</div>
-      <div>
-        <span class="logo-title">MakCan</span>
-        <span class="logo-subtitle">LAUNDRY & CARE</span>
+      <div class="container header-top">
+        <a href="index.html" class="logo">
+          <div class="logo-icon" aria-hidden="true">🧺</div>
+          <div>
+            <span class="logo-title">MakCan</span>
+            <span class="logo-subtitle">LAUNDRY &amp; CARE</span>
+          </div>
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="hamburger">
+          <span class="sr-only">buka menu navigasi</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="navbar" aria-label="Navigasi Utama">
+          <a href="index.html" class="active">Beranda</a>
+          <a href="layanan.html">Layanan</a>
+          <a href="menu.html">Menu Paket</a>
+          <a href="harga.html">Daftar Harga</a>
+          <a href="galeri.html">Galeri</a>
+          <a href="tentang.html">Tentang</a>
+          <a href="kontak.html">Kontak</a>
+        </nav>
       </div>
-      </a>
-
-      <input type="checkbox" id="menu-toggle"
-      class="menu-toggle" />
-    <label for="menu-toggle" class="hamburger"
-      <span class="sr-only">buka menu navigasi</span>
-      <span></span>
-      <span></span>
-      <span></span>
-    </label>
-
-    <nav class="navbar" aria-label="Navigasi Utama"
-      <a href="index.html" class="active">Beranda</a>
-      <a href="layanan.html">Layanan</a>
-      <a href="menu.html">Menu Paket</a>
-      <a href="harga.html">Daftar Harga</a>
-      <a href="galeri.html">Galeri</a>
-      <a href="tentang.html">Tentang</a>
-      <a href="kontak.html">Kontak</a>
-    </nav>
-    </div>
     </header>
-    
-</body>
+
+    <main>
+      <section class="container">
+        <div class="hero">
+          <div class="hero-text">
+            <h1>
+              Cucian Beres<br />
+              <span>Rapi &amp; Wangi</span><br />
+              Tanpa Ribet
+            </h1>
+            <p>
+              Serahkan tumpukan cucianmu ke MakCan Laundry dicuci dengan
+              deterjen lembut, disetrika uap hingga licin, dan diantar tepat
+              waktu sampai depan pintu.
+            </p>
+
+            <div class="hero-actions">
+              <a href="kontak.html" class="btn-primary">Laundry Sekarang</a>
+              <a href="menu.html" class="btn-outline">Lihat Menu Laundry</a>
+            </div>
+
+            <div class="hero-badges">
+              <div class="badge-item">👕 Cucian Rapi</div>
+              <div class="badge-item">✨ Wangi Tahan Lama</div>
+              <div class="badge-item">🛵 Antar Cepat</div>
+              <div class="badge-item">🧼 Garansi Cuci Ulang</div>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <img
+              src="img/loundry.webp"
+              alt="Tumpukan handuk bersih berwarna lembut terlipat rapi"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="container section">
+        <div class="section-header">
+          <h2>Kategori Layanan Utama</h2>
+          <a href="layanan.html" class="link-more">Semua Layanan →</a>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
